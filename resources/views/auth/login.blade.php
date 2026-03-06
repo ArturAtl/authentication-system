@@ -3,7 +3,6 @@
 @section('titulo', 'Registrar')
 
 @section('conteudo')
-    <h1>Registrar</h1>
 
     @if ($errors->any())
         <div>
@@ -27,7 +26,10 @@
                 <input name="password" class="form-control" id="inputSenha" type="password" placeholder="Digite aqui sua senha" required>
 
             </div>
-            <button type="submit" class="btn">Cadastrar-se</button>
+            <div class="mc-3">
+                <button type="submit" class="btn">Entrar</button>
+                <a class="link" href="{{ 'register' }}">Registrar</a>
+            </div>
         </div>
     </form>
 

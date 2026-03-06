@@ -3,7 +3,6 @@
 @section('titulo', 'Registrar')
 
 @section('conteudo')
-    <h1>Registrar</h1>
 
     @if ($errors->any())
         <div>
@@ -36,8 +35,9 @@
                 <label for="password-confirmation" class="form-label">Confirmar Senha</label>
                 <input name="password_confirmation" class="form-control" id="password-confirmation" type="password" placeholder="Confirme sua senha" required>
             </div>
-
-            <button type="submit" class="btn">Cadastrar-se</button>
+            <div class="mb-3">                
+                <button type="submit" class="btn">Cadastrar-se</button>
+            </div>
         </div>
     </form>
 @endsection 
